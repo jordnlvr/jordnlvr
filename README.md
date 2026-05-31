@@ -18,6 +18,7 @@ Right now I'm a **Mendix + AI specialist on Siemens' technical Center of Excelle
 
 | Project | What it is |
 |---|---|
+| [`ship-or-theater`](https://github.com/jordnlvr/ship-or-theater) | A multi-agent evaluator that scores AI claims **Ships vs. Theater** — tells real from hype |
 | [`@jordnlvr/mendix-mcp-server`](https://www.npmjs.com/package/@jordnlvr/mendix-mcp-server) | Published, in-production MCP server — RAG, vector search, multi-cloud deploy |
 | [`create-mendix-widget`](https://www.npmjs.com/package/create-mendix-widget) | "Zero to deployed widget in 60 seconds" — AI-assisted widget generator (npm) |
 | [`MendixToolkit`](https://github.com/jordnlvr/MendixToolkit) | A 40-tool multi-agent system for Mendix development |

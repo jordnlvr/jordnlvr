@@ -10,7 +10,7 @@ Right now I'm a **Mendix + AI specialist on Siemens' technical Center of Excelle
 
 ### What I build
 
-- **Production MCP servers** — published to npm and deployed live (RAG over Pinecone + Supabase, multi-cloud on Fly.io / Railway, CI/CD).
+- **MCP servers & RAG** — published to npm; retrieval over Pinecone + Supabase, with CI/CD.
 - **Multi-agent systems** — an executor plus parallel reviewers, 40 custom tools, safety-gated autonomous changes.
 - **Full-stack AI apps & developer tooling** — TypeScript / React / PostgreSQL / Docker; Rust / Tauri / C# desktop; Mendix Studio Pro integrations.
 
@@ -19,7 +19,7 @@ Right now I'm a **Mendix + AI specialist on Siemens' technical Center of Excelle
 | Project | What it is |
 |---|---|
 | [`ship-or-theater`](https://github.com/jordnlvr/ship-or-theater) | A multi-agent evaluator that scores AI claims **Ships vs. Theater** — tells real from hype |
-| [`@jordnlvr/mendix-mcp-server`](https://www.npmjs.com/package/@jordnlvr/mendix-mcp-server) | Published, in-production MCP server — RAG, vector search, multi-cloud deploy |
+| [`@jordnlvr/mendix-mcp-server`](https://www.npmjs.com/package/@jordnlvr/mendix-mcp-server) | npm-published MCP/RAG server — Pinecone + Supabase vector search |
 | [`create-mendix-widget`](https://www.npmjs.com/package/create-mendix-widget) | "Zero to deployed widget in 60 seconds" — AI-assisted widget generator (npm) |
 | [`MendixToolkit`](https://github.com/jordnlvr/MendixToolkit) | A 40-tool multi-agent system for Mendix development |
 | [`MendixSkills`](https://github.com/jordnlvr/MendixSkills) | A structured Mendix Studio Pro skill library + MCP server |

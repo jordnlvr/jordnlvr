@@ -6,6 +6,7 @@ Most of my work lives in private systems — agent swarms, memory engines, backg
 
 ## Public Projects
 
+- **[`ui-gate`](https://github.com/jordnlvr/ui-gate)** — Zero-config visual & dark-mode QA gate CLI for AI coding agents: catches dark-mode leaks, WCAG contrast, overflow, tap targets, and runtime errors across Desktop + Mobile × Light + Dark.
 - **[`cloudroom-plugins`](https://github.com/jordnlvr/cloudroom-plugins)** — A suite of TypeScript plugins for [Cloudroom](https://cloudroom.dev): live subagent & loop orchestration (`thread-activity`), WCAG-checked sidebar project theming (`project-palette`), and drag-safe activity autosorting (`project-autosort`).
 - **[`ship-or-theater`](https://github.com/jordnlvr/ship-or-theater)** — CLI and library that evaluates AI product and model claims with structured evidence instead of hype.
 - **[`MendixToolkit`](https://github.com/jordnlvr/MendixToolkit)** — Multi-agent automation and tooling suite for enterprise Mendix development.

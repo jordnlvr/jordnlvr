@@ -6,7 +6,7 @@ Full portfolio, local AI rig benchmark, and one-page brief: **[kellyseale.com](h
 
 ## Flagship Work
 
-- **[Concord2 Terminal](https://marketplace.mendix.com/link/component/201111)** *(Mendix / Siemens, co-built with Ricardo Perdigao)*: Connects Antigravity, Claude Code, Codex, and GitHub Copilot CLI to live Mendix project context and Studio Pro actions. Mendix reported more than 6,300 Marketplace downloads as of December 2026.
+- **[Concord2 Terminal](https://marketplace.mendix.com/link/component/201111)** *(Mendix / Siemens, co-built with Ricardo Perdigao)*: Connects Antigravity, Claude Code, Codex, and GitHub Copilot CLI to live Mendix project context and Studio Pro actions. Mendix reported more than 6,500 Marketplace downloads as of December 2026.
 - **[`ui-gate`](https://github.com/jordnlvr/ui-gate)** *(TypeScript, Playwright, npm)*: Visual and dark-mode QA gate CLI that audits Desktop + Mobile across Light and Dark themes for dark-mode leaks, computed WCAG contrast, overflow, tap targets, and runtime errors.
 - **[`pr-proof-gate`](https://github.com/jordnlvr/pr-proof-gate)** *(TypeScript, GitHub Actions, npm)*: Commit-bound PR proof gate CLI and GitHub Action that fails CI if test, build, or cross-model review receipts are missing or belong to a stale commit SHA.
 - **[`cloudroom-plugins`](https://github.com/jordnlvr/cloudroom-plugins)** *(TypeScript, React)*: Five MIT plugins for [Cloudroom](https://cloudroom.dev): live subagent & loop telemetry (`thread-activity`), WCAG-checked project theming (`project-palette`), activity autosorting (`project-autosort`), attention slips (`dispatch`), and quick `!` prompt macros (`quick-macros`).

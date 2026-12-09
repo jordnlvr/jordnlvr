@@ -6,7 +6,7 @@ Most of my work lives in private systems — agent swarms, memory engines, backg
 
 ## Featured Projects
 
-- **[`cloudroom-plugins`](https://github.com/jordnlvr/cloudroom-plugins)** *(TypeScript · React)* — Three [Cloudroom](https://cloudroom.dev) IDE plugins: live subagent & loop orchestration (`thread-activity`), WCAG-checked sidebar theming (`project-palette`), and drag-safe activity autosorting (`project-autosort`).
+- **[`cloudroom-plugins`](https://github.com/jordnlvr/cloudroom-plugins)** *(TypeScript · React)* — Five [Cloudroom](https://cloudroom.dev) IDE plugins: live subagent & loop orchestration (`thread-activity`), WCAG-checked sidebar theming (`project-palette`), drag-safe activity autosorting (`project-autosort`), in-window attention slips (`dispatch`), and a zero-shift `!` prompt macro switchboard (`quick-macros`).
 - **[`ui-gate`](https://github.com/jordnlvr/ui-gate)** *(TypeScript · Playwright)* — Visual & dark-mode QA gate CLI that audits Desktop + Mobile across Light & Dark themes for dark-mode input leaks, computed WCAG contrast, overflow, mobile tap targets, and runtime errors.
 - **[`agent-crew`](https://github.com/jordnlvr/agent-crew)** *(TypeScript · 0 Deps)* — Cross-platform (Windows/macOS/Linux, zero `tmux`) multi-model coding-agent orchestrator across Claude, Codex, and Gemini with isolated Git worktrees, process-tree watchdogs, and mandatory cross-provider code review.
 - **[`ai-quota`](https://github.com/jordnlvr/ai-quota)** *(TypeScript · 0 Deps)* — Local-first multi-provider AI subscription quota & burn-rate pacing CLI, shell statusline, and Light/Dark localhost dashboard for Claude, Codex, and Gemini.

@@ -1,24 +1,25 @@
 # Kelly Seale
 
-30 years shipping software. Today I spend every day building AI agents, multi-agent orchestration, and developer tools that actually run in production.
+AI Systems Architect & Software Engineer at Mendix (Siemens). Writing software since 1994.
 
-Most of my work lives in private systems — agent swarms, memory engines, background supervisors, and enterprise AI tooling. This profile highlights the standalone developer tools, plugins, and libraries I've opened up.
+Full portfolio, local AI rig benchmark, and one-page brief: **[kellyseale.com](https://kellyseale.com)**
 
-## Featured Projects
+## Flagship Work
 
-- **[`cloudroom-plugins`](https://github.com/jordnlvr/cloudroom-plugins)** *(TypeScript · React)* — Five [Cloudroom](https://cloudroom.dev) IDE plugins: live subagent & loop orchestration (`thread-activity`), WCAG-checked sidebar theming (`project-palette`), drag-safe activity autosorting (`project-autosort`), in-window attention slips (`dispatch`), and a zero-shift `!` prompt macro switchboard (`quick-macros`).
-- **[`ui-gate`](https://github.com/jordnlvr/ui-gate)** *(TypeScript · Playwright)* — Visual & dark-mode QA gate CLI that audits Desktop + Mobile across Light & Dark themes for dark-mode input leaks, computed WCAG contrast, overflow, mobile tap targets, and runtime errors.
-- **[`agent-crew`](https://github.com/jordnlvr/agent-crew)** *(TypeScript · 0 Deps)* — Cross-platform (Windows/macOS/Linux, zero `tmux`) multi-model coding-agent orchestrator across Claude, Codex, and Gemini with isolated Git worktrees, process-tree watchdogs, and mandatory cross-provider code review.
-- **[`ai-quota`](https://github.com/jordnlvr/ai-quota)** *(TypeScript · 0 Deps)* — Local-first multi-provider AI subscription quota & burn-rate pacing CLI, shell statusline, and Light/Dark localhost dashboard for Claude, Codex, and Gemini.
-- **[`agent-memory`](https://github.com/jordnlvr/agent-memory)** *(Python · Stdlib only)* — Single-file SQLite + FTS5 + local semantic vector memory engine for coding agents with quote-backed fact provenance, superseding history, an engineering lessons ledger, and entity graph traversal.
-- **[`ship-or-theater`](https://github.com/jordnlvr/ship-or-theater)** *(TypeScript)* — Multi-agent claim evaluator that scores AI product and benchmark claims with structured evidence: **SHIPS**, **MIXED**, or **THEATER**.
+- **[Concord2 Terminal](https://marketplace.mendix.com/link/component/201111)** *(Mendix / Siemens, co-built with Ricardo Perdigao)*: Connects Antigravity, Claude Code, Codex, and GitHub Copilot CLI to live Mendix project context and Studio Pro actions. Mendix reported more than 6,300 Marketplace downloads as of December 2026.
+- **[`ui-gate`](https://github.com/jordnlvr/ui-gate)** *(TypeScript, Playwright, npm)*: Visual and dark-mode QA gate CLI that audits Desktop + Mobile across Light and Dark themes for dark-mode leaks, computed WCAG contrast, overflow, tap targets, and runtime errors.
+- **[`pr-proof-gate`](https://github.com/jordnlvr/pr-proof-gate)** *(TypeScript, GitHub Actions, npm)*: Commit-bound PR proof gate CLI and GitHub Action that fails CI if test, build, or cross-model review receipts are missing or belong to a stale commit SHA.
+- **[`cloudroom-plugins`](https://github.com/jordnlvr/cloudroom-plugins)** *(TypeScript, React)*: Five MIT plugins for [Cloudroom](https://cloudroom.dev): live subagent & loop telemetry (`thread-activity`), WCAG-checked project theming (`project-palette`), activity autosorting (`project-autosort`), attention slips (`dispatch`), and quick `!` prompt macros (`quick-macros`).
+- **[`ai-quota`](https://github.com/jordnlvr/ai-quota)** *(TypeScript, npm)*: Local-first 5-hour and 7-day subscription quota pacing CLI, shell statusline, and Light/Dark localhost dashboard across Claude, Codex, and Gemini.
+- **[`ship-or-theater`](https://jordnlvr.github.io/ship-or-theater/)** *(TypeScript, CLI + MCP server, npm)*: Public evidence rubric and claim evaluator that grades AI product and model claims with cited evidence and flags missing proof.
 
-## What I Build With
+## Personal AI Rig Components
 
-- **Languages:** TypeScript, Python, C#, PowerShell, SQL
-- **AI & Orchestration:** Multi-agent routing, cross-model review loops (Claude, Codex, Gemini), local + cloud hybrid memory/retrieval, automated visual & browser QA gates
-- **Apps & Infra:** Node.js, React, Playwright, SQLite, PostgreSQL, Docker, Windows desktop tooling
+I run a 128 GB unified-memory GMKtec EVO-X2 (AMD Ryzen AI Max+ 395 Strix Halo) alongside frontier models (Claude, Codex, Gemini), and open-sourced two of its building blocks:
+
+- **[`agent-crew`](https://github.com/jordnlvr/agent-crew)** *(TypeScript, 0 deps, npm)*: Cross-platform multi-model dispatcher using isolated Git worktrees and cross-provider review by default.
+- **[`agent-memory`](https://github.com/jordnlvr/agent-memory)** *(Python stdlib, SQLite, PyPI)*: Single-file local memory store combining FTS5 BM25, local semantic vectors, engineering lessons, and a required source quote on every fact.
 
 ## Links
 
-[LinkedIn](https://www.linkedin.com/in/kellyseale) · kelly@kellyseale.com
+[kellyseale.com](https://kellyseale.com) · [LinkedIn](https://www.linkedin.com/in/kellyseale) · kelly@kellyseale.com
